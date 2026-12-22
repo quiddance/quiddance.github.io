@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en" class="developer" data-astro-cid-b6ug2bru> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="swap"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ZDeDZzdR.js"></script><meta name="description" content="Native interactions contract · Build native desktop and mobile interfaces in Rust, from a single embedded view to an entire app."><meta name="theme-color" content="#171421"><meta property="og:type" content="website"><meta property="og:title" content="Native interactions contract · Eidos · Quiddance"><meta property="og:description" content="Native interactions contract · Build native desktop and mobile interfaces in Rust, from a single embedded view to an entire app."><link rel="icon" href="/brand/quid-blueprint-icon.svg" type="image/svg+xml"><title>Native interactions contract · Eidos · Quiddance</title><link rel="canonical" href="https://quid.dance/docs/eidos/native-interactions-contract/"><link rel="stylesheet" href="/_astro/Site.ho2VgeCQ.css"><style>form[data-astro-cid-uufp3sb6]{position:relative}@media(scripting:none){form[data-astro-cid-uufp3sb6]{display:none}}kbd[data-astro-cid-uufp3sb6]{position:absolute;top:50%;right:.85rem;transform:translateY(-50%);border:1px solid var(--line);padding:0 .42rem;color:var(--muted);pointer-events:none}form[data-astro-cid-uufp3sb6]:focus-within kbd[data-astro-cid-uufp3sb6],input[data-astro-cid-uufp3sb6]:not(:placeholder-shown)+kbd[data-astro-cid-uufp3sb6]{display:none}.results[data-astro-cid-uufp3sb6]{padding-block:1rem}p[data-astro-cid-uufp3sb6]{color:var(--muted)}ol[data-astro-cid-uufp3sb6]{list-style:none;padding:0;margin:.6rem 0 0}a[data-astro-cid-uufp3sb6]{display:grid;gap:.35rem;border-top:1px solid var(--line);padding-block:1rem;text-decoration:none;overflow-wrap:anywhere}small[data-astro-cid-uufp3sb6]{font:.84rem/1.4 var(--mono);color:var(--accent)}strong[data-astro-cid-uufp3sb6]{font:700 1.3rem/1.2 var(--display)}a[data-astro-cid-uufp3sb6]:hover strong[data-astro-cid-uufp3sb6]{color:var(--acid)}span[data-astro-cid-uufp3sb6]{color:var(--muted)}
+img[data-astro-cid-zszermsy]{flex:none}.app[data-astro-cid-zszermsy]{border-radius:22%}
+</style><link rel="stylesheet" href="/_astro/_..Dv5eJBoC.css"></head> <body data-astro-cid-b6ug2bru> <a class="skip-link action" href="#main" data-astro-cid-b6ug2bru>Skip to content</a> <header class="site-header" data-astro-cid-b6ug2bru> <div class="wrap masthead" data-astro-cid-b6ug2bru> <a class="wordmark" href="/" aria-label="Quiddance home" data-astro-cid-b6ug2bru> <img src="/brand/quiddance-white.svg" alt="" width="1200" height="235" data-astro-cid-b6ug2bru> </a> <nav aria-label="Main" data-astro-cid-b6ug2bru> <a href="/products/" data-astro-cid-b6ug2bru>Products</a> <a href="/developers/" data-astro-cid-b6ug2bru>Developers</a> <a href="/docs/" aria-current="location" data-astro-cid-b6ug2bru>Docs</a> <a href="/#about" data-astro-cid-b6ug2bru>About</a> </nav> </div> </header>  <main class="wrap" id="main" tabindex="-1" data-astro-cid-uadgga6g> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-uadgga6g> <a href="/developers/" data-astro-cid-uadgga6g>Developers</a> / <a href="/docs/" data-astro-cid-uadgga6g>Documentation</a> / <a href="/docs/eidos/" data-astro-cid-uadgga6g>Eidos</a> </nav> <div class="search" data-astro-cid-uadgga6g><form role="search" action="/docs/" data-index="/docs/search.json" data-external="[{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Glyph&quot;,&quot;text&quot;:&quot;Build a terminal interface with React components, flexbox layout, and keyboard input.&quot;,&quot;href&quot;:&quot;https://semos.sh/docs/glyph/&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Xyron&quot;,&quot;text&quot;:&quot;Pipe structured data between commands and script your shell in Lua.&quot;,&quot;href&quot;:&quot;https://github.com/semos-labs/xyron/tree/main/docs&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Aion&quot;,&quot;text&quot;:&quot;See and edit Google Calendar and CalDAV events from the terminal.&quot;,&quot;href&quot;:&quot;https://semos.sh/docs/aion/&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Epist&quot;,&quot;text&quot;:&quot;Read, search, and reply to email in the terminal with Vim-style keys.&quot;,&quot;href&quot;:&quot;https://semos.sh/docs/epist/&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Attyx&quot;,&quot;text&quot;:&quot;An open-source terminal for running and coordinating coding agents.&quot;,&quot;href&quot;:&quot;https://attyx.sh/docs/&quot;}]" data-astro-cid-uufp3sb6> <input type="search" name="q" autocomplete="off" aria-label="Search documentation" placeholder="Search guides, commands and APIs…" data-astro-cid-uufp3sb6> <kbd aria-hidden="true" data-astro-cid-uufp3sb6>/</kbd> </form> <div class="results" hidden data-astro-cid-uufp3sb6> <p role="status" data-astro-cid-uufp3sb6></p> <ol data-astro-cid-uufp3sb6></ol> <template data-astro-cid-uufp3sb6> <li data-astro-cid-uufp3sb6><a data-astro-cid-uufp3sb6><small data-astro-cid-uufp3sb6></small><strong data-astro-cid-uufp3sb6></strong><span data-astro-cid-uufp3sb6></span></a></li> </template> </div> <script type="module" src="/_astro/DocsSearch.astro_astro_type_script_index_0_lang.BFMeMNeJ.js"></script></div> <div class="reading" data-astro-cid-uadgga6g> <button class="menu" aria-controls="chapters" aria-expanded="false" type="button" data-astro-cid-uadgga6g> <img src="/libraries/eidos.svg" alt="" width="25" height="25" data-astro-cid-zszermsy>Eidos guides
+</button> <nav id="chapters" class="sidebar" aria-label="Project documentation" data-astro-cid-uadgga6g> <h2 data-astro-cid-uadgga6g><img src="/libraries/eidos.svg" alt="" width="32" height="32" data-astro-cid-zszermsy>Eidos</h2> <details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Getting started</summary> <a href="/docs/eidos/" data-astro-cid-uadgga6g>Build a counter</a><a href="/docs/eidos/state/" data-astro-cid-uadgga6g>Conditional controls</a><a href="/docs/eidos/platforms/" data-astro-cid-uadgga6g>Platform setup</a><a href="/docs/eidos/compiler/" data-astro-cid-uadgga6g>Prepare a native project</a> </details><details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Building views</summary> <a href="/docs/eidos/views/" data-astro-cid-uadgga6g>Building an Eidos app</a><a href="/docs/eidos/signals/" data-astro-cid-uadgga6g>Signals, memos and effects</a><a href="/docs/eidos/layout/" data-astro-cid-uadgga6g>Layout</a><a href="/docs/eidos/platform-design/" data-astro-cid-uadgga6g>Designing native Eidos components</a><a href="/docs/eidos/environment/" data-astro-cid-uadgga6g>Native environment preferences</a><a href="/docs/eidos/design-systems/" data-astro-cid-uadgga6g>Design tokens and Eidos Gallery</a> </details><details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Controls and forms</summary> <a href="/docs/eidos/controls/" data-astro-cid-uadgga6g>Native controls</a><a href="/docs/eidos/forms-actions-feedback/" data-astro-cid-uadgga6g>Forms, actions and feedback</a><a href="/docs/eidos/advanced-controls/" data-astro-cid-uadgga6g>Advanced controls</a><a href="/docs/eidos/specialized-controls/" data-astro-cid-uadgga6g>Specialized controls</a><a href="/docs/eidos/editing/" data-astro-cid-uadgga6g>Editing, pickers and split panes</a><a href="/docs/eidos/images/" data-astro-cid-uadgga6g>Images</a> </details><details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Navigation and input</summary> <a href="/docs/eidos/navigation/" data-astro-cid-uadgga6g>Navigation and application structure</a><a href="/docs/eidos/focus/" data-astro-cid-uadgga6g>Native focus</a><a href="/docs/eidos/shortcuts/" data-astro-cid-uadgga6g>Keyboard shortcuts</a><a href="/docs/eidos/menus/" data-astro-cid-uadgga6g>Native menus</a><a href="/docs/eidos/overlays/" data-astro-cid-uadgga6g>Overlays and popup menus</a><a href="/docs/eidos/dialogs/" data-astro-cid-uadgga6g>Native alerts and confirmations</a><a href="/docs/eidos/windows/" data-astro-cid-uadgga6g>Independent windows</a><a href="/docs/eidos/interactions/" data-astro-cid-uadgga6g>Canvas input and native transfers</a><a href="/docs/eidos/system-services/" data-astro-cid-uadgga6g>System services</a> </details><details open data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Native integration</summary> <a href="/docs/eidos/native-integration/" data-astro-cid-uadgga6g>Native extensions and host integration</a><a href="/docs/eidos/bridge/" data-astro-cid-uadgga6g>Rust and native views</a><a href="/docs/eidos/native-controls-contract/" data-astro-cid-uadgga6g>Native control factory contracts</a><a href="/docs/eidos/native-editing-contract/" data-astro-cid-uadgga6g>Native editing extensions</a><a href="/docs/eidos/native-images-contract/" data-astro-cid-uadgga6g>Native image resource contract</a><a href="/docs/eidos/native-interactions-contract/" aria-current="page" data-astro-cid-uadgga6g>Native interactions contract</a><a href="/docs/eidos/native-presentations-contract/" data-astro-cid-uadgga6g>Native presentation bridge</a> </details>  <a class="source" href="https://github.com/quiddance/eidos" data-astro-cid-uadgga6g>GitHub ↗</a> <details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Switch project</summary> <a href="/docs/custos/" data-astro-cid-uadgga6g>Custos</a><a href="/docs/vellum/" data-astro-cid-uadgga6g>Vellum</a><a href="/docs/glyph/" data-astro-cid-uadgga6g>Glyph</a><a href="/docs/tessera/" data-astro-cid-uadgga6g>Tessera</a><a href="/docs/tessera-protocol/" data-astro-cid-uadgga6g>Tessera protocol</a> </details> </nav> <article data-astro-cid-uadgga6g> <div class="label" data-astro-cid-uadgga6g>Quiddance / Rust · Native UI</div> <h1 data-astro-cid-uadgga6g>Native interactions contract</h1>  <div class="prose" data-astro-cid-uadgga6g><p>For Rust handlers and examples, see <a href="../interactions/">canvas and transfer interactions</a>. Use the formats below to connect native events to the <a href="../bridge/">bridge</a>.</p>
+<p>Encode <code>EidosCommand</code> payloads in little-endian order. Native hosts copy borrowed command data before returning the batch. All callbacks enter on the owning UI thread after borrowed batches end. Identifiers and revisions remain private to the bridge.</p>
+<h2 id="canvas-pointer-events">Canvas pointer events</h2>
+<p>Pass exactly 72 bytes to <code>eidos_ui_pointer_v2(app, EidosBytes)</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Type</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>u32</td>
+<td>Version 1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>u32</td>
+<td>Canvas node</td>
+</tr>
+<tr>
+<td>8</td>
+<td>u32</td>
+<td>Phase down 0, move 1, up 2, cancel 3, hover 4, leave 5, wheel 6</td>
+</tr>
+<tr>
+<td>12</td>
+<td>u32</td>
+<td>Device unknown 0, mouse 1, touch 2, pen 3</td>
+</tr>
+<tr>
+<td>16</td>
+<td>u64</td>
+<td>Contact identifier, stable until up or cancellation</td>
+</tr>
+<tr>
+<td>24</td>
+<td>f64</td>
+<td>Monotonic timestamp in seconds, zero means unavailable</td>
+</tr>
+<tr>
+<td>32, 36</td>
+<td>f32</td>
+<td>View-local logical x, y</td>
+</tr>
+<tr>
+<td>40, 44</td>
+<td>u32</td>
+<td>Buttons and modifiers, using existing pointer bits</td>
+</tr>
+<tr>
+<td>48</td>
+<td>u32</td>
+<td>Pressure present 0 or 1</td>
+</tr>
+<tr>
+<td>52</td>
+<td>f32</td>
+<td>Normalized pressure in 0..1, zero when absent</td>
+</tr>
+<tr>
+<td>56, 60</td>
+<td>f32</td>
+<td>Wheel delta x, y in logical pixels, positive right/down</td>
+</tr>
+<tr>
+<td>64, 68</td>
+<td>u32</td>
+<td>Reserved, zero</td>
+</tr>
+</tbody>
+</table>
+<p>All numeric values must be finite. Timestamps must be nonnegative. Wheel deltas are zero outside wheel events. Rust maps positions into the centered drawing using Contain scaling. Wheel deltas use the same scale. A contact must start inside the canvas drawing and remains captured until up/cancel, even outside its bounds. No synthetic pointer is created from trackpad pinch.</p>
+<p>Track at most 32 active contacts per canvas. Excess contacts are ignored until their end. Cancellation occurs on native capture loss, removal, disablement, detachment, or backgrounding. The older <code>eidos_ui_pointer</code> export supplies an unknown device, unavailable timestamp and pressure, and zero wheel deltas.</p>
+<h2 id="gesture-registration">Gesture registration</h2>
+<p>Command 24 registers or replaces gestures on one canvas. Set <code>id</code> to the canvas node and <code>index</code> to 1. Pack these fields into <code>text</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Allowed values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revision</td>
+<td><code>u64</code></td>
+<td>Nonzero, strictly increasing on replacement</td>
+</tr>
+<tr>
+<td>Enabled kinds</td>
+<td><code>u32</code></td>
+<td>Pan 1, pinch 2, rotation 4, long press 8</td>
+</tr>
+<tr>
+<td>Flags</td>
+<td><code>u32</code></td>
+<td>Consume wheel 1, exclusive manipulation 2</td>
+</tr>
+</tbody>
+</table>
+<p>Reject unknown bits. Both flags default to off. Parent scrolling normally cancels the canvas’s contacts and gestures. Exclusive manipulation gives the canvas ownership. Wheel events still reach the parent unless the canvas consumes them. Only gestures on the same canvas can run together. Preserve other controls’ selection, scrolling, actions and accessibility behavior.</p>
+<p>Remove the registration when its scope ends with command 25, the same node ID and an empty payload.</p>
+<h3 id="report-capabilities-and-gestures">Report capabilities and gestures</h3>
+<p>Send exactly 56 bytes to <code>eidos_ui_gesture(app, EidosBytes)</code>. The event kind is an ordinal. The enabled and supported kinds are bitmasks.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Type</th>
+<th>Field</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0, 4</td>
+<td><code>u32</code></td>
+<td>Version 1, node ID</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>u64</code></td>
+<td>Captured registration revision</td>
+</tr>
+<tr>
+<td>16</td>
+<td><code>u32</code></td>
+<td>Capabilities 0, pan 1, pinch 2, rotation 3, long press 4</td>
+</tr>
+<tr>
+<td>20</td>
+<td><code>u32</code></td>
+<td>Began 0, changed 1, ended 2, cancelled 3</td>
+</tr>
+<tr>
+<td>24</td>
+<td><code>f64</code></td>
+<td>Nonnegative timestamp</td>
+</tr>
+<tr>
+<td>32, 36</td>
+<td><code>f32</code></td>
+<td>x, y</td>
+</tr>
+<tr>
+<td>40, 44</td>
+<td><code>f32</code></td>
+<td>Scale, rotation</td>
+</tr>
+<tr>
+<td>48, 52</td>
+<td><code>u32</code></td>
+<td>Supported kinds, reserved zero</td>
+</tr>
+</tbody>
+</table>
+<p>After registration, report capabilities with phase, timestamp, coordinates, scale and rotation set to zero. Send an empty mask if no gestures are available. Only emit supported gestures. Rust checks the revision on both capabilities and events.</p>
+<p>Use finite numbers. Pan reports cumulative translation in drawing units, applying only the scale conversion. Long press reports the drawing location including the centered Contain offset. Both use scale 1 and rotation 0. Pinch and rotation use zero coordinates. Pinch starts at scale 1, stays positive and uses rotation 0. Rotation reports cumulative radians with scale 1.</p>
+<h2 id="copy-transfers">Copy transfers</h2>
+<p>Built-in text inputs (kind 4) reject source and target registration as Unsupported to preserve editing and selection. Use a separate labeled transfer surface. Registrations on other elements are additive and must not replace arbitrary extension listeners or delegates. A source offers either text or files, never a mixture. A target declares accepted kinds before native drag negotiation. Operations are copy only. Native drag sessions retain immutable source snapshots, independent of later source updates. Inbound delivery is asynchronous, bounded, and scoped to the target registration.</p>
+<h3 id="register-a-source-or-target">Register a source or target</h3>
+<p>Each host can have up to 256 live registrations across sources, targets and gestures. Set <code>id</code> to the node in all four commands.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>26, register or replace a source</td>
+<td><code>index = 1</code>, then in <code>text</code> a <code>u64</code> revision followed by the data body</td>
+</tr>
+<tr>
+<td>27, register or replace a target</td>
+<td><code>index = 1</code>, then in <code>text</code> a <code>u64</code> revision, <code>u32</code> accepted kinds (text 1, files 2), <code>u32 maxFiles</code> and <code>u64 maxBytes</code></td>
+</tr>
+<tr>
+<td>28, remove a source</td>
+<td>Empty payload</td>
+</tr>
+<tr>
+<td>29, remove a target</td>
+<td>Empty payload</td>
+</tr>
+</tbody>
+</table>
+<p>Replacing or removing a target cancels pending loads and suppresses late callbacks. Explicit cancellation in Rust changes the revision and keeps the options so the target can accept another drop. Retained providers must release references to closed hosts and activities.</p>
+<h3 id="validate-the-data-body">Validate the data body</h3>
+<p>Start the body with a <code>u32</code> kind and a <code>u32</code> count.</p>
+<ul>
+<li>For text (kind 1), set the count to 1. Write a <code>u32</code> length followed by that many UTF-8 bytes. Reject NUL and text longer than 1 MiB.</li>
+<li>For files (kind 2), write one record per file. Each record contains a <code>u32</code> name length, a <code>u64</code> data length, the UTF-8 basename and the file data. Both lengths count bytes.</li>
+</ul>
+<p>Accept up to 16 files and 16 MiB of file data in total. Each basename must contain 1 to 255 UTF-8 bytes. Reject NUL, slash, backslash, C0/C1 controls and line or paragraph separators. Outgoing file names additionally follow the existing portable export-name rules, including Windows reserved names, punctuation, and trailing dot/space restrictions. Incoming display names need not be Windows-portable. File bytes may be empty. Names <code>.</code> and <code>..</code> are invalid. Validate lengths before casting, allocation, or reading. Do not accept native filesystem paths from application payloads.</p>
+<h3 id="report-a-transfer">Report a transfer</h3>
+<p>Start each <code>eidos_ui_transfer(app, EidosBytes)</code> payload with this 32-byte header.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>u32 version = 1</span></span>
+<span class="line"><span>u32 node</span></span>
+<span class="line"><span>u64 revision</span></span>
+<span class="line"><span>u64 session</span></span>
+<span class="line"><span>u32 state</span></span>
+<span class="line"><span>u32 error</span></span></code></pre>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Session</th>
+<th>Body</th>
+<th>Error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 loading</td>
+<td>Nonzero</td>
+<td>Empty</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1 complete</td>
+<td>Nonzero</td>
+<td>Data body</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2 failed</td>
+<td>Nonzero</td>
+<td>Empty</td>
+<td>Error code</td>
+</tr>
+<tr>
+<td>3 source availability</td>
+<td>0</td>
+<td>Empty</td>
+<td>0 if available, otherwise error code</td>
+</tr>
+<tr>
+<td>4 target availability</td>
+<td>0</td>
+<td>Empty</td>
+<td>0 if available, otherwise error code</td>
+</tr>
+</tbody>
+</table>
+<p>Use code 1 for unsupported, 2 for unavailable, 3 for invalid input, 4 for too large, 5 for cancelled, 6 for failed and 7 for busy. Omit native error strings. Availability stays unknown until attachment.</p>
+<p>Assign increasing session numbers per host without reuse. A new accepted drop cancels the target’s old session. Loading is optional. Deliver at most one terminal result per session. Ignore duplicates, old sessions, stale revisions and callbacks for removed targets or closed hosts. Release registry borrows before invoking loading or terminal callbacks.</p>
+<h3 id="bound-asynchronous-work">Bound asynchronous work</h3>
+<p>Before accepting a copy, check that the target is enabled, its owner is attached and the target accepts the offered type. Verify the size while reading from the provider. Retained transfer payloads and their reserved transport metadata and scratch space share a 32 MiB budget per host. The budget covers only transfer work. Each target has at most one active incoming load, and each host has at most 16. Before incoming I/O, reserve the configured <code>maxBytes</code> plus bounded transport metadata and scratch space. Keep that reservation until both the worker and any queued completion have retired. Reject excess work with <code>Busy</code>. After removing a source or cancelling a worker, keep its buffers until the last native reader finishes.</p>
+<h3 id="manage-temporary-file-access">Manage temporary file access</h3>
+<p>Android outgoing files use a non-exported, grant-enabled content provider with authority <code>${applicationId}.eidos.drag</code>. Provider tokens are random per session and resolve only to bounded immutable bytes owned by that session. No externally supplied path is opened.</p>
+<p>After a successful drag, keep Android provider data and Linux file URIs available for five minutes or until the host closes, whichever comes first. End unsuccessful sessions when the drag ends. Keep data for any open readers until they finish. Never evict active leases to admit another drag. Treat the URIs as temporary leases. Android hosts require the provider declaration in their manifest before advertising file drag sources as supported. Generated application manifests include this declaration.</p></div> <p class="credit" data-astro-cid-uadgga6g> <a href="https://github.com/quiddance/eidos/blob/d4d8cc856c9deca9d5ce55ee8cabc9165fe30872/docs/native-interactions-contract.md" data-astro-cid-uadgga6g>Source on GitHub ↗</a>  </p> <nav class="pager" aria-label="More guides" data-astro-cid-uadgga6g> <a href="/docs/eidos/native-images-contract/" data-astro-cid-uadgga6g>← Native image resource contract</a> <a href="/docs/eidos/native-presentations-contract/" data-astro-cid-uadgga6g>Native presentation bridge →</a> </nav> </article> <nav class="toc" aria-label="On this page" data-astro-cid-uadgga6g> <div class="label" data-astro-cid-uadgga6g>On this page</div> <a href="#canvas-pointer-events" data-astro-cid-uadgga6g>Canvas pointer events</a><a href="#gesture-registration" data-astro-cid-uadgga6g>Gesture registration</a><a href="#copy-transfers" data-astro-cid-uadgga6g>Copy transfers</a> </nav> </div> </main>  <footer class="footer" data-astro-cid-gcn2mc3v> <div class="wrap footer-inner" data-astro-cid-gcn2mc3v> <nav class="footer-links" aria-label="Footer" data-astro-cid-gcn2mc3v> <div data-astro-cid-gcn2mc3v> <h2 data-astro-cid-gcn2mc3v>Products</h2> <ul data-astro-cid-gcn2mc3v> <li data-astro-cid-gcn2mc3v><a href="/products/" data-astro-cid-gcn2mc3v>All products</a></li> <li data-astro-cid-gcn2mc3v><a href="/projects/aven/" data-astro-cid-gcn2mc3v>Aven</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/pawkin/" data-astro-cid-gcn2mc3v>Pawkin</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/keyguru/" data-astro-cid-gcn2mc3v>KeyGuru</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/via/" data-astro-cid-gcn2mc3v>Via</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/barbar/" data-astro-cid-gcn2mc3v>Barbar</a></li> </ul> </div> <div data-astro-cid-gcn2mc3v> <h2 data-astro-cid-gcn2mc3v>Developers</h2> <ul data-astro-cid-gcn2mc3v> <li data-astro-cid-gcn2mc3v><a href="/developers/" data-astro-cid-gcn2mc3v>Tools and libraries</a></li> <li data-astro-cid-gcn2mc3v><a href="/docs/" data-astro-cid-gcn2mc3v>Documentation</a></li> <li data-astro-cid-gcn2mc3v><a href="/projects/semos/" data-astro-cid-gcn2mc3v>Semos Labs</a></li> </ul> </div> <div data-astro-cid-gcn2mc3v> <h2 data-astro-cid-gcn2mc3v>Company</h2> <ul data-astro-cid-gcn2mc3v> <li data-astro-cid-gcn2mc3v><a href="/#about" data-astro-cid-gcn2mc3v>About Quiddance</a></li> <li data-astro-cid-gcn2mc3v><a href="/founder-note/" data-astro-cid-gcn2mc3v>Founder note</a></li> <li data-astro-cid-gcn2mc3v><a href="https://github.com/quiddance" data-astro-cid-gcn2mc3v>Quiddance on GitHub</a></li> </ul> </div> </nav> <div class="footer-signature" data-astro-cid-gcn2mc3v> <a href="/" aria-label="Quiddance home" data-astro-cid-gcn2mc3v><img src="/brand/quiddance-white.svg" alt="" width="1200" height="235" loading="lazy" data-astro-cid-gcn2mc3v></a> <p data-astro-cid-gcn2mc3v>© 2026 Quiddance, LLC</p> </div> </div> </footer> <script type="module" src="/_astro/Site.astro_astro_type_script_index_0_lang.Cj1pkyVe.js"></script> </body></html> <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.L9V5kDry.js"></script>

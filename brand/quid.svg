@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 420">
+  <defs>
+    <linearGradient id="mantle" x1=".1" y1=".32" x2=".9" y2=".68">
+      <stop stop-color="#d169ff"/><stop offset=".4" stop-color="#b13bfa"/><stop offset="1" stop-color="#821df2"/>
+    </linearGradient>
+    <linearGradient id="fold"><stop stop-color="#8421e1"/><stop offset="1" stop-color="#330467"/></linearGradient>
+    <radialGradient id="arm" cx=".29" cy=".24" r=".8">
+      <stop stop-color="#d16cff"/><stop offset=".62" stop-color="#a330fc"/><stop offset="1" stop-color="#5e0bbd"/>
+    </radialGradient>
+    <linearGradient id="foot" x1="0" y1=".3" x2=".86" y2=".67">
+      <stop stop-color="#7c16df"/><stop offset=".56" stop-color="#cb5afc"/><stop offset=".84" stop-color="#ab36f9"/><stop offset="1" stop-color="#7612db"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#arm)" d="M106 249C95 306 35 300 49 276Q54 270 61 276C80 288 98 251 68 236C31 218 -7 259 6 303C24 370 130 355 152 281L149 240Z"/>
+  <path fill="url(#arm)" d="M236 246C247 307 304 306 291 282Q287 276 281 282C262 294 246 255 274 242C313 224 346 266 334 308C315 377 212 357 191 286L196 236Z"/>
+  <path fill="url(#foot)" d="M143 220C130 262 129 341 87 346C52 350 61 400 103 401C161 402 183 319 184 242Z"/>
+  <path fill="url(#foot)" d="M168 223C172 305 208 370 168 375C138 379 147 430 195 417C267 397 225 290 204 221Z"/>
+  <path fill="url(#mantle)" d="M77 191C8 170 21 136 77 76C106 45 150 3 173 3C196 3 250 60 275 89C328 149 319 174 267 191C284 266 219 288 193 248Q173 221 149 248C119 287 63 258 77 191Z"/>
+  <path fill="url(#fold)" d="M79 191C3 150 103 148 125 117Q89 164 79 191Z"/>
+  <path fill="#44088e" d="M266 191C332 155 250 151 230 117Q258 164 266 191Z"/>
+  <path fill="#f9bcff" opacity=".38" d="M38 130C58 92 145 11 166 14Q180 14 125 117C99 145 24 138 55 179Q21 162 38 130Z"/>
+  <g fill="#f7c8ff">
+    <ellipse cx="116" cy="68" rx="14" ry="35" transform="rotate(44 116 68)"/>
+    <ellipse cx="80" cy="109" rx="8" ry="14" transform="rotate(42 80 109)"/>
+  </g>
+  <g fill="#1c102b">
+    <ellipse cx="122" cy="211" rx="30" ry="37" transform="rotate(-21 122 211)"/>
+    <ellipse cx="228" cy="211" rx="28" ry="37" transform="rotate(19 228 211)"/>
+  </g>
+  <path fill="#fffdf5" d="M132 192C95 169 86 245 130 246Q142 246 147 236Q127 242 123 211C132 210 131 204 123 203Z M234 188C215 186 186 230 208 243Q223 254 243 234C230 237 222 225 222 210C231 210 231 202 224 202Z"/>
+</svg>

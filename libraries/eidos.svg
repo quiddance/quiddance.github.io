@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#beacff">
+  <title>Eidos</title>
+  <path d="M4 17 31 3l28 14-27 14z"/>
+  <path d="M4 25 32 39l27-14v11L32 50 4 36z" fill="#9071f4"/>
+  <path d="m4 43 28 14 27-14v8L32 64 4 51z"/>
+  <path d="m32 39 27-14v11L32 50z" fill="#e4fb69"/>
+</svg>

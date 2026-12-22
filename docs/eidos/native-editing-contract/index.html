@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="en" class="developer" data-astro-cid-b6ug2bru> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="swap"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ZDeDZzdR.js"></script><meta name="description" content="Native editing extensions · Build native desktop and mobile interfaces in Rust, from a single embedded view to an entire app."><meta name="theme-color" content="#171421"><meta property="og:type" content="website"><meta property="og:title" content="Native editing extensions · Eidos · Quiddance"><meta property="og:description" content="Native editing extensions · Build native desktop and mobile interfaces in Rust, from a single embedded view to an entire app."><link rel="icon" href="/brand/quid-blueprint-icon.svg" type="image/svg+xml"><title>Native editing extensions · Eidos · Quiddance</title><link rel="canonical" href="https://quid.dance/docs/eidos/native-editing-contract/"><link rel="stylesheet" href="/_astro/Site.ho2VgeCQ.css"><style>form[data-astro-cid-uufp3sb6]{position:relative}@media(scripting:none){form[data-astro-cid-uufp3sb6]{display:none}}kbd[data-astro-cid-uufp3sb6]{position:absolute;top:50%;right:.85rem;transform:translateY(-50%);border:1px solid var(--line);padding:0 .42rem;color:var(--muted);pointer-events:none}form[data-astro-cid-uufp3sb6]:focus-within kbd[data-astro-cid-uufp3sb6],input[data-astro-cid-uufp3sb6]:not(:placeholder-shown)+kbd[data-astro-cid-uufp3sb6]{display:none}.results[data-astro-cid-uufp3sb6]{padding-block:1rem}p[data-astro-cid-uufp3sb6]{color:var(--muted)}ol[data-astro-cid-uufp3sb6]{list-style:none;padding:0;margin:.6rem 0 0}a[data-astro-cid-uufp3sb6]{display:grid;gap:.35rem;border-top:1px solid var(--line);padding-block:1rem;text-decoration:none;overflow-wrap:anywhere}small[data-astro-cid-uufp3sb6]{font:.84rem/1.4 var(--mono);color:var(--accent)}strong[data-astro-cid-uufp3sb6]{font:700 1.3rem/1.2 var(--display)}a[data-astro-cid-uufp3sb6]:hover strong[data-astro-cid-uufp3sb6]{color:var(--acid)}span[data-astro-cid-uufp3sb6]{color:var(--muted)}
+img[data-astro-cid-zszermsy]{flex:none}.app[data-astro-cid-zszermsy]{border-radius:22%}
+</style><link rel="stylesheet" href="/_astro/_..Dv5eJBoC.css"></head> <body data-astro-cid-b6ug2bru> <a class="skip-link action" href="#main" data-astro-cid-b6ug2bru>Skip to content</a> <header class="site-header" data-astro-cid-b6ug2bru> <div class="wrap masthead" data-astro-cid-b6ug2bru> <a class="wordmark" href="/" aria-label="Quiddance home" data-astro-cid-b6ug2bru> <img src="/brand/quiddance-white.svg" alt="" width="1200" height="235" data-astro-cid-b6ug2bru> </a> <nav aria-label="Main" data-astro-cid-b6ug2bru> <a href="/products/" data-astro-cid-b6ug2bru>Products</a> <a href="/developers/" data-astro-cid-b6ug2bru>Developers</a> <a href="/docs/" aria-current="location" data-astro-cid-b6ug2bru>Docs</a> <a href="/#about" data-astro-cid-b6ug2bru>About</a> </nav> </div> </header>  <main class="wrap" id="main" tabindex="-1" data-astro-cid-uadgga6g> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-uadgga6g> <a href="/developers/" data-astro-cid-uadgga6g>Developers</a> / <a href="/docs/" data-astro-cid-uadgga6g>Documentation</a> / <a href="/docs/eidos/" data-astro-cid-uadgga6g>Eidos</a> </nav> <div class="search" data-astro-cid-uadgga6g><form role="search" action="/docs/" data-index="/docs/search.json" data-external="[{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Glyph&quot;,&quot;text&quot;:&quot;Build a terminal interface with React components, flexbox layout, and keyboard input.&quot;,&quot;href&quot;:&quot;https://semos.sh/docs/glyph/&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Xyron&quot;,&quot;text&quot;:&quot;Pipe structured data between commands and script your shell in Lua.&quot;,&quot;href&quot;:&quot;https://github.com/semos-labs/xyron/tree/main/docs&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Aion&quot;,&quot;text&quot;:&quot;See and edit Google Calendar and CalDAV events from the terminal.&quot;,&quot;href&quot;:&quot;https://semos.sh/docs/aion/&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Epist&quot;,&quot;text&quot;:&quot;Read, search, and reply to email in the terminal with Vim-style keys.&quot;,&quot;href&quot;:&quot;https://semos.sh/docs/epist/&quot;},{&quot;title&quot;:&quot;Official documentation&quot;,&quot;heading&quot;:&quot;&quot;,&quot;project&quot;:&quot;Attyx&quot;,&quot;text&quot;:&quot;An open-source terminal for running and coordinating coding agents.&quot;,&quot;href&quot;:&quot;https://attyx.sh/docs/&quot;}]" data-astro-cid-uufp3sb6> <input type="search" name="q" autocomplete="off" aria-label="Search documentation" placeholder="Search guides, commands and APIs…" data-astro-cid-uufp3sb6> <kbd aria-hidden="true" data-astro-cid-uufp3sb6>/</kbd> </form> <div class="results" hidden data-astro-cid-uufp3sb6> <p role="status" data-astro-cid-uufp3sb6></p> <ol data-astro-cid-uufp3sb6></ol> <template data-astro-cid-uufp3sb6> <li data-astro-cid-uufp3sb6><a data-astro-cid-uufp3sb6><small data-astro-cid-uufp3sb6></small><strong data-astro-cid-uufp3sb6></strong><span data-astro-cid-uufp3sb6></span></a></li> </template> </div> <script type="module" src="/_astro/DocsSearch.astro_astro_type_script_index_0_lang.BFMeMNeJ.js"></script></div> <div class="reading" data-astro-cid-uadgga6g> <button class="menu" aria-controls="chapters" aria-expanded="false" type="button" data-astro-cid-uadgga6g> <img src="/libraries/eidos.svg" alt="" width="25" height="25" data-astro-cid-zszermsy>Eidos guides
+</button> <nav id="chapters" class="sidebar" aria-label="Project documentation" data-astro-cid-uadgga6g> <h2 data-astro-cid-uadgga6g><img src="/libraries/eidos.svg" alt="" width="32" height="32" data-astro-cid-zszermsy>Eidos</h2> <details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Getting started</summary> <a href="/docs/eidos/" data-astro-cid-uadgga6g>Build a counter</a><a href="/docs/eidos/state/" data-astro-cid-uadgga6g>Conditional controls</a><a href="/docs/eidos/platforms/" data-astro-cid-uadgga6g>Platform setup</a><a href="/docs/eidos/compiler/" data-astro-cid-uadgga6g>Prepare a native project</a> </details><details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Building views</summary> <a href="/docs/eidos/views/" data-astro-cid-uadgga6g>Building an Eidos app</a><a href="/docs/eidos/signals/" data-astro-cid-uadgga6g>Signals, memos and effects</a><a href="/docs/eidos/layout/" data-astro-cid-uadgga6g>Layout</a><a href="/docs/eidos/platform-design/" data-astro-cid-uadgga6g>Designing native Eidos components</a><a href="/docs/eidos/environment/" data-astro-cid-uadgga6g>Native environment preferences</a><a href="/docs/eidos/design-systems/" data-astro-cid-uadgga6g>Design tokens and Eidos Gallery</a> </details><details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Controls and forms</summary> <a href="/docs/eidos/controls/" data-astro-cid-uadgga6g>Native controls</a><a href="/docs/eidos/forms-actions-feedback/" data-astro-cid-uadgga6g>Forms, actions and feedback</a><a href="/docs/eidos/advanced-controls/" data-astro-cid-uadgga6g>Advanced controls</a><a href="/docs/eidos/specialized-controls/" data-astro-cid-uadgga6g>Specialized controls</a><a href="/docs/eidos/editing/" data-astro-cid-uadgga6g>Editing, pickers and split panes</a><a href="/docs/eidos/images/" data-astro-cid-uadgga6g>Images</a> </details><details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Navigation and input</summary> <a href="/docs/eidos/navigation/" data-astro-cid-uadgga6g>Navigation and application structure</a><a href="/docs/eidos/focus/" data-astro-cid-uadgga6g>Native focus</a><a href="/docs/eidos/shortcuts/" data-astro-cid-uadgga6g>Keyboard shortcuts</a><a href="/docs/eidos/menus/" data-astro-cid-uadgga6g>Native menus</a><a href="/docs/eidos/overlays/" data-astro-cid-uadgga6g>Overlays and popup menus</a><a href="/docs/eidos/dialogs/" data-astro-cid-uadgga6g>Native alerts and confirmations</a><a href="/docs/eidos/windows/" data-astro-cid-uadgga6g>Independent windows</a><a href="/docs/eidos/interactions/" data-astro-cid-uadgga6g>Canvas input and native transfers</a><a href="/docs/eidos/system-services/" data-astro-cid-uadgga6g>System services</a> </details><details open data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Native integration</summary> <a href="/docs/eidos/native-integration/" data-astro-cid-uadgga6g>Native extensions and host integration</a><a href="/docs/eidos/bridge/" data-astro-cid-uadgga6g>Rust and native views</a><a href="/docs/eidos/native-controls-contract/" data-astro-cid-uadgga6g>Native control factory contracts</a><a href="/docs/eidos/native-editing-contract/" aria-current="page" data-astro-cid-uadgga6g>Native editing extensions</a><a href="/docs/eidos/native-images-contract/" data-astro-cid-uadgga6g>Native image resource contract</a><a href="/docs/eidos/native-interactions-contract/" data-astro-cid-uadgga6g>Native interactions contract</a><a href="/docs/eidos/native-presentations-contract/" data-astro-cid-uadgga6g>Native presentation bridge</a> </details>  <a class="source" href="https://github.com/quiddance/eidos" data-astro-cid-uadgga6g>GitHub ↗</a> <details data-astro-cid-uadgga6g> <summary data-astro-cid-uadgga6g>Switch project</summary> <a href="/docs/custos/" data-astro-cid-uadgga6g>Custos</a><a href="/docs/vellum/" data-astro-cid-uadgga6g>Vellum</a><a href="/docs/glyph/" data-astro-cid-uadgga6g>Glyph</a><a href="/docs/tessera/" data-astro-cid-uadgga6g>Tessera</a><a href="/docs/tessera-protocol/" data-astro-cid-uadgga6g>Tessera protocol</a> </details> </nav> <article data-astro-cid-uadgga6g> <div class="label" data-astro-cid-uadgga6g>Quiddance / Rust · Native UI</div> <h1 data-astro-cid-uadgga6g>Native editing extensions</h1>  <div class="prose" data-astro-cid-uadgga6g><p>The built-in editor, picker and split-divider factories use version 1 of <code>NativeExtension</code>. Use the <a href="../bridge/#native-extensions-and-worker-delivery">extension commands and callbacks</a> for all three. For application code, see the <a href="../editing/">editing guide</a>.</p>
+<p>All integers and floats are little-endian. Payloads contain values and UTF-8 bytes, never pointers or native object layouts. Validate lengths, bounds, enum values and reserved bits before accessing data. Copy borrowed bytes before scheduling a callback. An extension must stop sending events when disposed or disabled by an ancestor, and must release any owned presentation or pointer capture.</p>
+<h2 id="editor">Editor</h2>
+<p>Use the same layout for properties and events in <code>dev.eidos.editor</code> version 1.</p>
+<table>
+<thead>
+<tr>
+<th>Byte offset</th>
+<th>Type</th>
+<th>Field</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>u64</td>
+<td>Revision, nonzero</td>
+</tr>
+<tr>
+<td>8</td>
+<td>u64</td>
+<td>Event serial, properties use zero</td>
+</tr>
+<tr>
+<td>16</td>
+<td>u32</td>
+<td>Flags bit 0 is read-only, other bits must be zero</td>
+</tr>
+<tr>
+<td>20</td>
+<td>u32</td>
+<td>Selection start in UTF-16 units</td>
+</tr>
+<tr>
+<td>24</td>
+<td>u32</td>
+<td>Selection end in UTF-16 units</td>
+</tr>
+<tr>
+<td>28</td>
+<td>u32</td>
+<td>Composition start, or <code>UINT32_MAX</code></td>
+</tr>
+<tr>
+<td>32</td>
+<td>u32</td>
+<td>Composition end, or <code>UINT32_MAX</code></td>
+</tr>
+<tr>
+<td>36</td>
+<td>u32</td>
+<td>UTF-8 text byte count</td>
+</tr>
+<tr>
+<td>40</td>
+<td>u32</td>
+<td>Formatting run count</td>
+</tr>
+<tr>
+<td>44</td>
+<td>bytes</td>
+<td>Text, followed immediately by runs</td>
+</tr>
+</tbody>
+</table>
+<p>Each 16-byte run contains four consecutive <code>u32</code> values for start, end, flags and RGBA. Style bits are bold (1), italic (2), underline (4), strikethrough (8) and foreground-present (16). No other bits are valid. RGBA has alpha in the least significant byte and must be zero when foreground-present is unset.</p>
+<p>The total length must equal <code>44 + text_byte_count + run_count * 16</code>, fit within 1 MiB, and contain no more than 4,096 runs. Text must be valid UTF-8 without NUL or CR. LF is the shared newline representation. Ranges use inclusive starts and exclusive ends. Both endpoints must fall on Unicode scalar boundaries in the UTF-16 encoding. Selection and composition may be empty and are independently valid within the text. Both composition fields must be <code>UINT32_MAX</code> when composition is absent. Runs must be nonempty, sorted and disjoint. Omitted ranges use native defaults.</p>
+<h3 id="preserve-selection-and-marked-text">Preserve selection and marked text</h3>
+<p>Native storage may use CRLF or CR. Normalize only the outgoing snapshot to LF and map selection, composition and run offsets when CRLF collapses to one code unit. Do not rewrite an active IME’s native storage just to normalize a snapshot. <code>EditorState::plain</code> normalizes application input. Directly supplied states must already use LF.</p>
+<h3 id="apply-edits-without-echoing-them">Apply edits without echoing them</h3>
+<p>A revision identifies an application-driven state. Accepted native events retain that revision. Before writing a native observation into the signal, the core records it as the comparison baseline, so the reactive echo does not create a new revision. Event serials must be nonzero and strictly increase within a revision. The core rejects stale revisions and repeated or decreasing serials. Read-only events may change selection or composition, but cannot change text, formatting or the read-only flag.</p>
+<p>On an update with the same revision, the native editor retains its text, spans, selection and marked text. When the application sends a new revision, end composition and suppress callbacks while replacing the changed text, attributes and selection. The composition fields describe the observed state. Never start an IME session from those fields. Style-only updates must not set the text string.</p>
+<p>Capture text, attributed runs, selection and composition as one atomic native snapshot. Coalesce identical snapshots and suppress callbacks while applying properties or disposing. Native clipboard, text undo, selection and IME behavior belong to the native editor. Host keyboard state must report text-input and composing state from the actual responder.</p>
+<p>On Apple platforms, whole-document replacement clears that editor’s undo history. Style-only application edits register native undo. Android retains native text undo, but public platform APIs do not supply rich-format undo grouping for direct external span changes. Hosts need not promise identical undo grouping.</p>
+<h2 id="pickers">Pickers</h2>
+<p>All picker properties begin with a nonzero <code>revision: u64</code>. Native events return that revision and the chosen value. The core advances it for external state changes, keeps it for accepted native echoes, and rejects stale or out-of-range events.</p>
+<table>
+<thead>
+<tr>
+<th>Factory</th>
+<th>Properties after revision</th>
+<th>Property length</th>
+<th>Event after revision</th>
+<th>Event length</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dev.eidos.date-picker</code></td>
+<td>Value, minimum and maximum dates</td>
+<td>44 bytes</td>
+<td>Chosen date</td>
+<td>20 bytes</td>
+</tr>
+<tr>
+<td><code>dev.eidos.time-picker</code></td>
+<td>Value, minimum and maximum minutes</td>
+<td>20 bytes</td>
+<td>Chosen minutes</td>
+<td>12 bytes</td>
+</tr>
+<tr>
+<td><code>dev.eidos.color-picker</code></td>
+<td>RGBA</td>
+<td>12 bytes</td>
+<td>Chosen RGBA</td>
+<td>12 bytes</td>
+</tr>
+</tbody>
+</table>
+<p>Encode the year, month and day as consecutive <code>u32</code> values. Dates use the Gregorian calendar, with years 1601 through 9999. Time values are <code>u32</code> minutes since midnight in <code>0..=1439</code>. Date and time models must satisfy <code>minimum &#x3C;= value &#x3C;= maximum</code>. Times are civil values within one day. Payloads carry no timestamp or time zone. RGBA is a packed <code>u32</code>, with alpha in the least significant byte. Picker alpha must be 255.</p>
+<p>Use native inline controls or owned native dialogs. Android color selection composes native channel sliders in a dialog because the platform has no standard color dialog. A native preview may update the signal continuously. Where the presentation offers Cancel, cancelling must retain the original value. Document whether each platform commits continuously or on confirmation.</p>
+<p>Dismiss presentations on disable, removal and owner closure. Retain the host’s presentation ownership rules. Do not let nested native loops reenter a borrowed Rust update batch. Defer presentation and event delivery to a safe boundary. Labels, accessibility and shared outer appearance apply to these controls.</p>
+<h2 id="split-divider">Split divider</h2>
+<p>Use <code>dev.eidos.split-divider</code> version 1.</p>
+<table>
+<thead>
+<tr>
+<th>Byte offset</th>
+<th>Type</th>
+<th>Property</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>u64</td>
+<td>Nonzero revision</td>
+</tr>
+<tr>
+<td>8</td>
+<td>u32</td>
+<td>Axis 0 for horizontal, 1 for vertical</td>
+</tr>
+<tr>
+<td>12</td>
+<td>u32</td>
+<td>Collapse 0 for none, 1 for first pane, 2 for second pane</td>
+</tr>
+<tr>
+<td>16</td>
+<td>f64</td>
+<td>Position in <code>0..=1</code></td>
+</tr>
+<tr>
+<td>24</td>
+<td>f64</td>
+<td>First pane’s preferred minimum</td>
+</tr>
+<tr>
+<td>32</td>
+<td>f64</td>
+<td>Second pane’s preferred minimum</td>
+</tr>
+</tbody>
+</table>
+<p>Properties are exactly 40 bytes. A 16-byte event contains a <code>u64</code> revision followed by an <code>f64</code> position. Position and minima must be finite. Minima must be nonnegative and representable as layout dimensions. The core advances revisions for external state changes, retains the revision for native echoes and rejects stale events. A valid divider event clears collapse.</p>
+<h3 id="calculate-pane-sizes">Calculate pane sizes</h3>
+<p>Taffy lays out two pane containers and an 8-unit native divider in a single pass. Horizontal places panes side by side and vertical places one above the other. Pane flex bases are their preferred minima, with grow factors <code>position</code> and <code>1 - position</code>, shrink factors of 1, and minimum layout extents of zero. When space is insufficient, the bases shrink proportionally.</p>
+<h3 id="handle-a-drag">Handle a drag</h3>
+<p>Calculate drag position from the divider’s frame at the start of the drag.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>extra = parent_extent - 8 - min_first - min_second</span></span>
+<span class="line"><span>position = clamp((divider_origin + drag_delta - min_first) / extra, 0, 1)</span></span></code></pre>
+<p>Do not emit if <code>extra &#x3C;= 0</code>. The native divider can inspect its own frame and parent bounds, but must not resize the panes itself. Split padding and gaps are zero. Outer width, height and grow properties still apply.</p>
+<p>A collapsed pane remains mounted with zero basis and grow, opacity zero and disabled interaction. The other pane grows to fill the available space. Clip collapsed descendants. Restore both panes through a valid divider event or an external state change.</p>
+<p>Capture the pointer or touch for the drag and cancel on capture loss, disable or disposal. Support arrow keys, Home and End, accessible adjustable values and a desktop resize cursor. Expand the touch target to at least 24 logical units through native hit slop where the host supports it. Keep pane children mounted throughout interaction and avoid permanent per-frame timers.</p></div> <p class="credit" data-astro-cid-uadgga6g> <a href="https://github.com/quiddance/eidos/blob/d4d8cc856c9deca9d5ce55ee8cabc9165fe30872/docs/native-editing-contract.md" data-astro-cid-uadgga6g>Source on GitHub ↗</a>  </p> <nav class="pager" aria-label="More guides" data-astro-cid-uadgga6g> <a href="/docs/eidos/native-controls-contract/" data-astro-cid-uadgga6g>← Native control factory contracts</a> <a href="/docs/eidos/native-images-contract/" data-astro-cid-uadgga6g>Native image resource contract →</a> </nav> </article> <nav class="toc" aria-label="On this page" data-astro-cid-uadgga6g> <div class="label" data-astro-cid-uadgga6g>On this page</div> <a href="#editor" data-astro-cid-uadgga6g>Editor</a><a href="#pickers" data-astro-cid-uadgga6g>Pickers</a><a href="#split-divider" data-astro-cid-uadgga6g>Split divider</a> </nav> </div> </main>  <footer class="footer" data-astro-cid-gcn2mc3v> <div class="wrap footer-inner" data-astro-cid-gcn2mc3v> <nav class="footer-links" aria-label="Footer" data-astro-cid-gcn2mc3v> <div data-astro-cid-gcn2mc3v> <h2 data-astro-cid-gcn2mc3v>Products</h2> <ul data-astro-cid-gcn2mc3v> <li data-astro-cid-gcn2mc3v><a href="/products/" data-astro-cid-gcn2mc3v>All products</a></li> <li data-astro-cid-gcn2mc3v><a href="/projects/aven/" data-astro-cid-gcn2mc3v>Aven</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/pawkin/" data-astro-cid-gcn2mc3v>Pawkin</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/keyguru/" data-astro-cid-gcn2mc3v>KeyGuru</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/via/" data-astro-cid-gcn2mc3v>Via</a></li><li data-astro-cid-gcn2mc3v><a href="/projects/barbar/" data-astro-cid-gcn2mc3v>Barbar</a></li> </ul> </div> <div data-astro-cid-gcn2mc3v> <h2 data-astro-cid-gcn2mc3v>Developers</h2> <ul data-astro-cid-gcn2mc3v> <li data-astro-cid-gcn2mc3v><a href="/developers/" data-astro-cid-gcn2mc3v>Tools and libraries</a></li> <li data-astro-cid-gcn2mc3v><a href="/docs/" data-astro-cid-gcn2mc3v>Documentation</a></li> <li data-astro-cid-gcn2mc3v><a href="/projects/semos/" data-astro-cid-gcn2mc3v>Semos Labs</a></li> </ul> </div> <div data-astro-cid-gcn2mc3v> <h2 data-astro-cid-gcn2mc3v>Company</h2> <ul data-astro-cid-gcn2mc3v> <li data-astro-cid-gcn2mc3v><a href="/#about" data-astro-cid-gcn2mc3v>About Quiddance</a></li> <li data-astro-cid-gcn2mc3v><a href="/founder-note/" data-astro-cid-gcn2mc3v>Founder note</a></li> <li data-astro-cid-gcn2mc3v><a href="https://github.com/quiddance" data-astro-cid-gcn2mc3v>Quiddance on GitHub</a></li> </ul> </div> </nav> <div class="footer-signature" data-astro-cid-gcn2mc3v> <a href="/" aria-label="Quiddance home" data-astro-cid-gcn2mc3v><img src="/brand/quiddance-white.svg" alt="" width="1200" height="235" loading="lazy" data-astro-cid-gcn2mc3v></a> <p data-astro-cid-gcn2mc3v>© 2026 Quiddance, LLC</p> </div> </div> </footer> <script type="module" src="/_astro/Site.astro_astro_type_script_index_0_lang.Cj1pkyVe.js"></script> </body></html> <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.L9V5kDry.js"></script>
